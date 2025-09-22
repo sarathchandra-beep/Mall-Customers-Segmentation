@@ -1,0 +1,44 @@
+🏬 Mall Customer Segmentation Project
+
+This project performs **data cleaning, preprocessing, and visualization** on the [Mall Customer Segmentation dataset](https://www.kaggle.com/vjchoudhary7/customer-segmentation-tutorial).
+
+## 📌 Project Overview
+The goal of this project is to:
+- Clean the raw dataset (handle nulls, duplicates, inconsistent formats)
+- Remove negative values for **Age**, **Annual Income**, and **Spending Score**
+- Encode gender values (Male → 0, Female → 1)
+- Add a new **5-Day Week** column with random Yes/No values
+- Scale numeric columns for further machine learning tasks
+- Visualize customer distribution using plots
+- Save cleaned data into Excel for further analysis
+
+## 🛠️ Technologies Used
+- **Python 3.x**
+- **Pandas** – Data cleaning & transformation  
+- **NumPy** – Random data generation  
+- **Scikit-learn** – StandardScaler for normalization  
+- **OpenPyXL** – Save cleaned dataset to Excel  
+
+## 📂 Project Structure
+Mall\_Customer\_Segmentation/
+│
+├── Mall\_Customers.csv                # Original dataset
+├── mall\_customers\_clean.py           # Main script for data cleaning & visualization
+├── Mall\_Customers\_Clean.xlsx         # Cleaned output (before scaling)
+├── Mall\_Customers\_With\_5DayWeek.xlsx # Cleaned output with extra column
+└── README.md                         # Project documentation
+
+
+## 📌 Example Output
+
+| Customer\_ID | Gender | Age | Annual\_Income\_k | Spending\_Score | 5\_Day\_Week |
+| ------------ | ------ | --- | ----------------- | --------------- | ------------ |
+| 1            | 0      | 19  | 15                | 39              | Yes          |
+| 2            | 0      | 21  | 15                | 81              | No           |
+| 3            | 1      | 20  | 16                | 6               | Yes          |
+
+
+## 🙌 Acknowledgements
+
+Dataset source: [Kaggle - Mall Customer Segmentation Data](https://www.kaggle.com/vjchoudhary7/customer-segmentation-tutorial)
+
